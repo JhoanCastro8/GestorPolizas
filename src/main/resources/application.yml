@@ -1,0 +1,25 @@
+spring:
+
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521/orcl
+    username: POLIZAS_APP
+    password: admin
+    driver-class-name: oracle.jdbc.OracleDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.OracleDialect
+        format_sql: true
+
+    show-sql: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
